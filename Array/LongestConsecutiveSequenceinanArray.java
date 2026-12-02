@@ -10,9 +10,7 @@
 // //     }
 
 // //     public int LongestConsecutiveSequenceinanArray(int[] nums) {
-// //         if (nums.length == 0) {
-// //             return 0;
-// //         }
+// //         if (nums.length == 0)  return 0;
 // //         int n = nums.length;
 // //         int longest = 1;
 // //         for (int i = 0; i < n; i++) {
@@ -43,8 +41,7 @@
 // class Solution {
 //     public int LongestConsecutiveSequenceinanArray(int[] nums) {
 //         int n = nums.length;
-//         if (n == 0)
-//             return 0;
+//         if (n == 0) return 0;
 //         Arrays.sort(nums);
 //         int lastSmaller = Integer.MIN_VALUE;
 //         int cnt = 0;
@@ -53,8 +50,7 @@
 //             if (nums[i] - 1 == lastSmaller) {
 //                 cnt += 1;
 //                 lastSmaller = nums[i];
-//             }
-//             else if (nums[i] != lastSmaller) {
+//             } else if (nums[i] != lastSmaller) {
 //                 cnt = 1;
 //                 lastSmaller = nums[i];
 //             }
@@ -71,16 +67,15 @@
 //     }
 // }
 
-// tc 0(nlogn)
-// sc 0(1)
+// tc 0(nlogn) for sorting and On for copying array and overall all on
+// sc 0(n)
 
 import java.util.*;
 
 class Solution {
     public int LongestConsecutiveSequenceinanArray(int[] nums) {
         int n = nums.length;
-        if (n == 0)
-            return 0;
+        if (n == 0) return 0;
         int longest = 1;
         Set<Integer> st = new HashSet<>();
         for (int i = 0; i < n; i++) {

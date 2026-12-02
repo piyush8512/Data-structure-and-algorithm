@@ -14,7 +14,7 @@
 // //             jumpTwo = solve(ind - 2, height, dp) + Math.abs(height[ind] - height[ind - 2]);
 // //         }
 // //         dp[ind] = Math.min(jumpOne, jumpTwo);
-// //         return dp[ind];
+// //         return dp[ind];         
 // //     }
 
 // //     public int frogJumps(int[] height) {

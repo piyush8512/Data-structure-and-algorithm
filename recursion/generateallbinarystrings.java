@@ -1,4 +1,4 @@
-package subsequencepattern;
+
 
 // public class generateallbinarystrings {
 

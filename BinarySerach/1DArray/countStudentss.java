@@ -55,7 +55,7 @@
 //optimal code 
 import java.util.*;
 
-public class Solution {
+public class countStudentss {
     public static int countStudents(ArrayList<Integer> arr, int pages) {
         int n = arr.size();
         int students = 1; 

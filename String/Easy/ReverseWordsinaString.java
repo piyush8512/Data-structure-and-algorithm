@@ -1,12 +1,5 @@
 //  Reverse Words in a String | infosys
-
-// // public class ReverseWordsinaString {
-    
-// // }
-
-
-// //bruteforce
-
+// //bruteforc
 // import java.util.*;
 
 // class Solution {
@@ -76,6 +69,6 @@ class ReverseWordsinaString {
         System.out.println(obj.reverseWords(s));
     }
 }
-
+//output: "skills coding amazing"
 // Time Complexity: O(n) where n is the length of the input string, as we traverse it once to extract words and once to join them.
 // Space Complexity: O(1)

@@ -1,4 +1,4 @@
-//* Majority Element
+//** Majority Element
 
 // //brute force approach
 // class Solution {
@@ -7,13 +7,9 @@
 //         for (int i = 0; i < n; i++) {
 //             int cnt = 0;
 //             for (int j = 0; j < n; j++) {
-//                 if (nums[j] == nums[i]) {
-//                     cnt++;
-//                 }
+//                 if (nums[j] == nums[i]) cnt++;
 //             }
-//             if (cnt > (n / 2)) {
-//                 return nums[i];
-//             }
+//             if (cnt > (n / 2)) return nums[i];
 //         }
 //         return -1;
 //     }
@@ -31,7 +27,7 @@
 
 // // tc 0(n^2)
 // // sc 0(1)
-
+//==============
 // //better approach
 
 // import java.util.*;
@@ -63,6 +59,7 @@
 
 // tc 0(n)
 // sc 0(n)
+//moore voting algorithm  
 class Solution {
     public int majorityElement(int[] nums) {
         int n = nums.length;
@@ -106,3 +103,5 @@ public class FindtheMajorityElementthatoccursmorethanNBy2times {
         System.out.println("The majority element is: " + ans);
     }
 }
+// tc 0(n)
+// sc 0(1)
