@@ -32,7 +32,7 @@
 //optimal solution
 class Solution {
     public boolean checkIthBit(int n, int i) {
-        return (n & (1 << i)) != 0;  // If the i-th bit is 1, the result will be non-zero
+        return (n & (1 << i)) != 0;  
     }
 }
 

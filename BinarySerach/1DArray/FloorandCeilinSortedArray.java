@@ -20,7 +20,6 @@ class FloorCeilFinder {
         return ans;
     }
 
-    // Function to find ceiling
     public int findCeil(int[] arr, int x) {
         int low = 0, high = arr.length - 1;
         int ans = -1;
